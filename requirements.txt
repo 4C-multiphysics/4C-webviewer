@@ -36,7 +36,7 @@ distlib==0.4.4
     # via virtualenv
 docstring-parser==0.17.0
     # via cyclopts
-docutils==0.22.4
+docutils==0.23.1
     # via rich-rst
 filelock==4.3.0
     # via
